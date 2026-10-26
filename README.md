@@ -41,7 +41,7 @@ Some headings do not have one rate — the notification splits them by the speci
 }
 ```
 
-**9 of 61 rows carry `gst_percent: null`**: the Chapter 29 bulk-drug-intermediate family (2936/2937/2941 and their 6-digit children — Schedule II "all organic chemicals" at 18% vs Schedule I "drugs and medicines" at 5%, a classification call the source notification does not resolve for that chapter), 300290, 300620, 300630, 3306, 3401 and 9022. Never guess one of the candidate rates for these — read `notes` and classify per product.
+**19 of 61 rows carry `gst_percent: null`**: the Chapter 29 bulk-drug-intermediate family (2936/2937/2941 and their 6-digit children — Schedule II "all organic chemicals" at 18% vs Schedule I "drugs and medicines" at 5%, a classification call the source notification does not resolve for that chapter), 300290, 300620, 300630, 3306, 3401 and 9022. Never guess one of the candidate rates for these — read `notes` and classify per product.
 
 Fields:
 - `hsn` — 4-, 6-, or 8-digit code (string, digits only).
