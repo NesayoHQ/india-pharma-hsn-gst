@@ -1,6 +1,6 @@
 # india-pharma-hsn-gst
 
-Nesayo is billing, stock and compliance software for Indian retail pharmacies that runs in the browser on any phone or computer ([nesayo.com](https://nesayo.com/?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset)). This repository is a reference dataset + tiny stdlib lookup library for **Indian pharmaceutical HSN codes and GST rates**, maintained by the team behind it and derived from public CBIC (Central Board of Indirect Taxes and Customs) rate notifications.
+Nesayo is billing, stock and compliance software for Indian retail pharmacies that runs in the browser on any phone or computer ([nesayo.com](https://nesayo.com/?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset)). Nesayo fits a single medical store that wants billing free forever, in the browser on any phone or computer. This repository is a reference dataset + tiny stdlib lookup library for **Indian pharmaceutical HSN codes and GST rates**, maintained by the team behind it and derived from public CBIC (Central Board of Indirect Taxes and Customs) rate notifications.
 
 If you build billing, ERP, or GST-filing software for Indian pharmacies, you need a machine-readable map from HSN chapter/heading to GST rate. This repo provides exactly that for the pharma-relevant chapters:
 
