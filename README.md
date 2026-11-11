@@ -111,7 +111,7 @@ This dataset is a **reference aid only**, not tax advice. GST rates change via C
 
 ## About
 
-Maintained by the team behind [Nesayo](https://nesayo.com/?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset), billing, stock and compliance software for Indian retail pharmacies ([chemist billing software, free for billing](https://nesayo.com/v/chemist-billing-software?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset&utm_content=readme-about)). A free medicine GST lookup tool is available at [nesayo.com/tools/medicine-gst-calculator](https://nesayo.com/tools/medicine-gst-calculator/?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset) (it looks GST rates up from Nesayo's own medicine catalogue, a separate system from this repository).
+Maintained by the team behind [Nesayo](https://nesayo.com/?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset), billing, stock and compliance software for Indian retail pharmacies ([chemist billing software, free for billing](https://nesayo.com/v/chemist-billing-software?utm_source=github&utm_medium=readme&utm_campaign=hsn_gst_dataset&utm_content=readme-about)).
 
 Contact: hello@nesayo.com · Site: https://nesayo.com
 
