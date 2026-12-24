@@ -28,20 +28,7 @@ If you build billing, ERP, or GST-filing software for Indian pharmacies, you nee
 }
 ```
 
-Some headings do not have one rate — the notification splits them by the specific product, not just the HSN code. Those rows carry `gst_percent: null`, and `notes` names the candidate rates and their serial numbers:
-
-```json
-{
-  "hsn": "3306",
-  "description": "Preparations for oral or dental hygiene (dentifrices, denture powders, mouthwash, dental floss)",
-  "gst_percent": null,
-  "category": "oral-hygiene",
-  "notes": "Product-dependent: toothpaste (Sch I S. No. 246), tooth powder (HSN 3306 10 10, S. No. 247) and dental floss (HSN 3306 20 00, S. No. 248) are 5%. Other oral/dental hygiene preparations (mouthwash, denture fixative pastes/powders) are 18% under Schedule II S. No. 63. See the 6-digit entries below for a specific product.",
-  "source": "Notification No. 9/2025-Central Tax (Rate), dated 17 September 2025 (effective 22 September 2025), Schedule I S. No. 246-248 vs Schedule II S. No. 63 — rate is product-dependent"
-}
-```
-
-**19 of 61 rows carry `gst_percent: null`**: the Chapter 29 bulk-drug-intermediate family (2936/2937/2941 and their 6-digit children — Schedule II "all organic chemicals" at 18% vs Schedule I "drugs and medicines" at 5%, a classification call the source notification does not resolve for that chapter), 300290, 300620, 300630, 3306, 3401 and 9022. Never guess one of the candidate rates for these — read `notes` and classify per product.
+Some rows are product-dependent and carry `gst_percent: null`. Read their `notes` and `source` fields, then check the current CBIC rate notification and confirm the medicine classification with your CA before invoicing.
 
 Fields:
 - `hsn` — 4-, 6-, or 8-digit code (string, digits only).
